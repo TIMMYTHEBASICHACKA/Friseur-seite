@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Keller Cuts – Übungsfriseur</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: #000;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin: 0;
+        }
+
+        section {
+            padding: 30px 20px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #e63946;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #000;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>✂ Keller Cuts</h1>
+    <p>Übungsfriseur – Ich lerne & verbessere meine Skills</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>💈 Was ich anbiete</h2>
+        <p>• Herrenhaarschnitt<br>
+           • Fade üben<br>
+           • Bart trimmen<br>
+           • Styling</p>
+    </div>
+
+    <div class="card">
+        <h2>💶 Bezahlung</h2>
+        <p><strong>Der Haarschnitt ist kostenlos.</strong><br>
+        Trinkgeld ist freiwillig 😊</p>
+    </div>
+
+    <div class="card">
+        <h2>📲 Termin</h2>
+        <p>Nur mit Termin über WhatsApp</p>
+        <a href="#" class="button">Termin anfragen</a>
+    </div>
+</section>
+
+<footer>
+    ⚠️ Nur Übungszwecke – kein offizieller Friseurbetrieb
+</footer>
+
+</body>
+</html>
